@@ -32,4 +32,4 @@ ready.execute()
 
 
 ---
-ReadyHandler is defined [here](https://github.com/YetNT/int4d/src/handler/ready.ts)
+ReadyHandler is defined [here](https://github.com/YetNT/int4d/blob/main/src/handler/ready.ts)
