@@ -1,6 +1,6 @@
 Command Handler, which handles slash command creation, deletion, editing and running of slash commands
 
-# Pre-Read
+## Pre-Read
 
 Before you use the CommandHandler class, make sure you have a `/commands/` folder with all the commands you'd like to import, they should export an object with these minimum parameters:
 
@@ -14,9 +14,9 @@ module.exports = {
 }
 ```
 
-# Constructor
+## Constructor
 
-## Parameters
+### Parameters
 
 - `client`: Discord.js Client Instance
 - `path`: Path in which your exported command objects are stored. The handler will **not** work if you do not use path.
@@ -29,7 +29,7 @@ const path = require("path")
 
 const handler = new CommandHandler(client, path.join(__dirname, "commands"))
 ```
-### readerOptions
+#### readerOptions
 
 Information for the handler and text that displays the the user when the CommandHandler is running checks before the actual command's code
 
@@ -45,7 +45,7 @@ Information for the handler and text that displays the the user when the Command
 }
 ```
 
-### loaderOptions
+#### loaderOptions
 
 Text that displays in the console when the CommandHandler is loading a command.
 
@@ -61,9 +61,9 @@ If there is no log in the console for a specific command, then it has been loade
 }
 ```
 
-# Methods
+## Methods
 
-## registerCommands()
+### registerCommands()
 **(asynchronous function)**
 - `serverId`**(optional)**: Register all commands in a specific server. if not provided it will be application wide
 
@@ -75,7 +75,7 @@ const handler = new CommandHandler(client, path.join(__dirname, "commands"));
 })
 ```
 
-## handleCommands()
+### handleCommands()
 **(asynchronous function)**
 - `...middleWare`: Functions to run before a command is run.
 
@@ -97,7 +97,7 @@ const blacklist = (commandObject, interaction) => {
 await handler.handleCommands(blacklist)
 ```
 
-### Middleware Parameters and use
+#### Middleware Parameters and use
 
 Middleware is to define your own custom functions you want to run when a command is run by anyone. This can be a function to check for cooldown or function to add XP to a user.
 
@@ -114,7 +114,7 @@ The Middleware **must** take in these parameters
 And should always return 1 or another number. If it returns 1 it counts as a fail so the function won't proceed. Another number returned is okay seen as a pass and the function continues.
 (If you don't understand, if a normal user tries to run a dev command, it will return 1, which means it wont run and their met with a fail message)
 
-#### Example
+##### Example
 
 Here i define a command with the custom property `canBeServerDisabled` 
 ```js
