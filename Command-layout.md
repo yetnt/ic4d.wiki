@@ -1,6 +1,6 @@
 This package requires your commands to be layed out specifically.
 
-# Normal
+## Normal
 ```js
 module.exports = {
    name:"rob",
@@ -10,7 +10,7 @@ module.exports = {
    }
 }
 ```
-# Deleted
+## Deleted
 Command will be deleted and when it's loaded again it will be skipped.
 ```js
 module.exports = {
@@ -22,7 +22,7 @@ module.exports = {
    }
 }
 ```
-# Developer Only Command
+## Developer Only Command
 Command that only a developer can run
 ```js
 module.exports = {
@@ -34,7 +34,7 @@ module.exports = {
    }
 }
 ```
-# Permissions Required
+## Permissions Required
 User needs permission
 ```js
 const {PermissionFlagsBits} = require("discord.js")
