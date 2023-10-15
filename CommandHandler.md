@@ -7,7 +7,7 @@ Before you use the CommandHandler class, make sure you have a `/commands/` folde
 ```js
 module.exports = {
     name:"command-name",
-    description:"Command Description that looks cool"
+    description:"Command Description that looks cool",
     callback: async (client, interaction) => {
         interaction.reply("Wow!")
     }
@@ -100,6 +100,11 @@ await handler.handleCommands(blacklist)
 ### Middleware Parameters and use
 
 Middleware is to define your own custom functions you want to run when a command is run by anyone. This can be a function to check for cooldown or function to add XP to a user.
+
+Middleware that the package already contains is :
+- Check to see if developer command
+- Check to see if bot has sufficient permissions
+- Check to see if user has sufficient permissions
 
 The Middleware **must** take in these parameters
 
