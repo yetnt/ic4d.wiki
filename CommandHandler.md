@@ -111,7 +111,8 @@ The Middleware **must** take in these parameters
 - `commandObject`: This is the commandObject that every command contains, this can check for the commands name, description, options, choices or a custom property you wish
 - `interaction`**(optional)**: If the middleware function requires you to take in interaction for some reason, here you go 😃 
 
-And should always return 1 or another number. If it returns 1 it counts as a fail so the function won't proceed. Any number returned is okay.
+And should always return 1 or another number. If it returns 1 it counts as a fail so the function won't proceed. Another number returned is okay seen as a pass and the function continues.
+(If you don't understand, if a normal user tries to run a dev command, it will return 1, which means it wont run and their met with a fail message)
 
 #### Example
 
