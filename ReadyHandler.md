@@ -1,5 +1,3 @@
-# ReadyHandler
-
 Ready handler is a handler that runs a set of functions when the bot starts.
 
 ## Constructor
