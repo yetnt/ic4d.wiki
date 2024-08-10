@@ -47,9 +47,9 @@ Command Handler, which handles slash command creation, deletion, editing and run
     -   Discord.js Client Instance
 -   `path`**: string**
     -   Path in which your exported command objects are stored. The handler will **not** work if you do not use path.
--   `runFlags`**: [RunFlags](#runflags)**
+-   `runFlags`**: [RunFlags](https://github.com/YetNT/ic4d/wiki/Interfaces-and-Types#runflags)**
     -   **(optional)** Command Reader Options
--   `loaderOptions`**: [LoaderOptions](#loaderoptions)**
+-   `loaderOptions`**: [LoaderOptions](https://github.com/YetNT/ic4d/wiki/Interfaces-and-Types#loaderoptions)**
     -   **(optional)** Command Loader Options
 
 ```js
@@ -200,7 +200,7 @@ Context Menus work a bit differently then the other interactions, please refer t
 
     -   Path to where interactions are stored.
 
--   `loaderOptions`**: [LoaderOptions](#loaderoptions)**
+-   `loaderOptions`**: [LoaderOptions](https://github.com/YetNT/ic4d/wiki/Interfaces-and-Types#loaderoptions)**
     -   **(optional)** Context Menu Loader Options
 
 ```js
@@ -487,7 +487,7 @@ const button = new InteractionBuilder().setCustomId("my-cool-button");
 
 Sets the type of the interaction. (Either "selectMenu", "button" or "modal")
 
--   `type`: [InteractionTypeStrings](#interactiontypestrings)
+-   `type`: [InteractionTypeStrings](https://github.com/YetNT/ic4d/wiki/Interfaces-and-Types#interactiontypestrings)
     -   Type of the interaction.
 
 **_`returns`: [self](#interactionbuilder)_**
@@ -501,7 +501,7 @@ const selectMenu = new InteractionBuilder().setType("selectMenu");
 Function to be called when the interaction is called. (Is that how you say it?)
 
 -   `fn`**: (
-    interaction: [InteractionTypeStringsMap<this["type"]>](#interactiontypestringsmap),
+    interaction: [InteractionTypeStringsMap<this["type"]>](https://github.com/YetNT/ic4d/wiki/Interfaces-and-Types#interactiontypestringsmap),
     client?: [Client](https://discord.js.org/docs/packages/discord.js/main/Client:Class)
     ) => void | Promise\<void>**
     -   The function to be called (Parameters: `(interaction, client)`)
