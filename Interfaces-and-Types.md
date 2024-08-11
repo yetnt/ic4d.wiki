@@ -134,6 +134,36 @@ const obj: LoaderOptions = {
 };
 ```
 
+# InteractionHandlerFlags
+
+An interface that represents anything you can do with the interactions when they are run, BUT before YOUR code executes.
+
+## Properties
+
+### **_debugger: boolean_**
+
+```
+Default value: false
+```
+
+Enable Debugger mode. Prints (almost) everything that happens behind the scenes of course not with the API itself.
+
+### **_disableLogs: boolean_**
+
+```
+Default value: false
+```
+
+Disabling Logging of the Context Menu Loader. Not advised but hey it's your bot. Default is false.
+
+### **_refreshContextMenus: boolean_**
+
+```
+Default value: false
+```
+
+Clears Context Menus
+
 # LoaderOptions
 
 Interface that represents default string values for the loader to log to the console when it encounters a command/context menu.
