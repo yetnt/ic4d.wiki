@@ -203,6 +203,10 @@ Context Menus work a bit differently then the other interactions, please refer t
 -   `loaderOptions`**: [LoaderOptions](https://github.com/YetNT/ic4d/wiki/Interfaces-and-Types#loaderoptions)**
     -   **(optional)** Context Menu Loader Options
 
+-   `flags`**: [InteractionHandlerFlags](https://github.com/YetNT/ic4d/wiki/Interfaces-and-Types#interactionhandlerflags)**
+
+    -   **(optional)** Interaction Handler Flags
+
 ```js
 const { InteractionHandler } = require("ic4d");
 const path = require("path");
