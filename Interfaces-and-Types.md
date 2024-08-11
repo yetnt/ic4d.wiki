@@ -83,30 +83,6 @@ Default value: false
 
 Disabling Logging of the Command Loader. Not advisable but hey it's your bot.
 
-### **_esImports: boolean_**
-
-```brainfuck
-- NOT SURE IF IT WORKS, STILL NEED TO TEST.
-```
-
-```
-Default value: false
-```
-
-Enable this if you're using typescript, Allows for es imports.
-
-### **_esImportsDisableNoExportFound: boolean_**
-
-```brainfuck
-- NOT SURE IF IT WORKS, STILL NEED TO TEST.
-```
-
-```
-Default value: false
-```
-
-If you're using esImports, and you leave this at it's default, then if a file ion the commands folder does not export a SlashCommandManager class as one of the exports, an error will be thrown.
-
 ### **_production: boolean_**
 
 ```
@@ -130,7 +106,6 @@ const obj: LoaderOptions = {
     debugger: true,
     production: true,
     disableLogs: true,
-    esImports: false, // I like my life simple.
 };
 ```
 
